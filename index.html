@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAREAS</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+</head>
+<body class="text-center">
+    <div class="container">
+        <h1>SISTEMA DE TAREAS COMPLETADAS</h1>
+        <div class="row">
+            <div class="col-4">
+                <h2>LISTA TAREAS</h2>
+                <div class="d-grid gap-2">
+                    <button
+                        type="button"
+                        name=""
+                        id="btn_mostrar_tareas"
+                        class="btn btn-primary"
+                    >
+                        Mostrar Tareas
+                    </button>
+                </div>
+                <hr>
+                <div id="tabla_tareas">
+                    <div
+                        class="table-responsive"
+                    >
+                        <table
+                            class="table table-primary"
+                        >
+                            <thead>
+                                <tr>
+                                    <th scope="col">TAREA</th>
+                                    <th scope="col">ESTADO</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tabla_mostrar">
+                                
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                </div>
+                <hr>
+                <div class="d-grid gap-2">
+                    <button
+                        type="button"
+                        name=""
+                        id="btn_contados"
+                        class="btn btn-primary"
+                    >
+                        Mostrar Contados
+                    </button>
+                </div>
+                
+                
+            </div>
+            <div class="col-4">
+                <h2>CUANTAS TAREAS COMPLETADA?</h2>
+                <div id="txt_completas"></div>
+            </div>
+            <div class="col-4">
+                <h2>¿CUANTAS TAREAS PENDIENTES?</h2>
+                <div id="txt_pendientes"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.min.js"></script>
+    <script src="./public/js/tarea.js"></script>
+</body>
+</html>
